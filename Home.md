@@ -7,6 +7,6 @@ https://docs.google.com/document/d/1dHsb_k3Xo5f4yFx802sMe22z6NYq3FeZc9l4bB0exMk/
 - Talisman integration presentation
 https://docs.google.com/presentation/d/1vsfJ5TYPXcvF4vmY7fHfM25lcNmZdjh6YfUyyoOzVAw/edit?usp=sharing
 
-Wireframes
+- Wireframes
 https://www.figma.com/file/FhC9nZ2qy78rPRNVdDzqe9/Tuxedo-Wireframes?type=design&node-id=502-317&mode=design&t=q7YLk4DGOtBPqbQW-0
 https://www.figma.com/file/FhC9nZ2qy78rPRNVdDzqe9/Tuxedo-Wireframes?type=design&node-id=520-19467&mode=design&t=q7YLk4DGOtBPqbQW-0
