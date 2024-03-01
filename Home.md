@@ -10,6 +10,10 @@ https://docs.google.com/document/d/1dHsb_k3Xo5f4yFx802sMe22z6NYq3FeZc9l4bB0exMk/
 
 https://docs.google.com/presentation/d/1vsfJ5TYPXcvF4vmY7fHfM25lcNmZdjh6YfUyyoOzVAw/edit?usp=sharing
 
+- Talisman wallet docs
+
+https://docs.talisman.xyz/talisman/introduction/welcome-to-talisman
+
 - Wireframes
 
 https://www.figma.com/file/FhC9nZ2qy78rPRNVdDzqe9/Tuxedo-Wireframes?type=design&node-id=502-317&mode=design&t=q7YLk4DGOtBPqbQW-0
