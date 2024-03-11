@@ -2,6 +2,9 @@
 
 https://docs.google.com/spreadsheets/d/1u2RBBX0in6sBEgwLMu21zln7BQj6uij_IpXl2C1rmkI/edit?usp=sharing
 
+Updated (11-March): https://docs.google.com/spreadsheets/d/1fa8OwwnaaO3nDhTIl4CFeNTW3Dthp1akSxqo0oWpM9E/edit?usp=sharing
+
+
 - DApp specification
 
 https://docs.google.com/document/d/1dHsb_k3Xo5f4yFx802sMe22z6NYq3FeZc9l4bB0exMk/edit?usp=sharing
