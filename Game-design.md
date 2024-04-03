@@ -21,7 +21,7 @@ For a complete solution we need to implement in the blockchain level i.e in Kitt
 
 
 
-Below is the initial idea for demo:
+### **Below is the initial idea for demo:**
 
 Wallet should mint coins when a user account is created. The amount of minted coins should be equal to or greater than the default price of a kitty, ensuring that users can purchase at least one kitty for breeding.
 For example, if the default price of a kitty is 100, then the user should have at least 100 coins upon account creation.
