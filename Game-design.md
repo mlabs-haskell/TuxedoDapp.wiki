@@ -51,8 +51,8 @@ The following use cases encompass the most important functionalities:
 
 I can see one potential issue here, now gender of newly created is decided randomly. So it can potentially hinder breeding if all minted kitties are of the same gender.
 
-For demo purpose we ca have below workaround :
+For demo purpose we can have below workaround :
 
-1. Modify the existing create kitty API to accept gender as a parameter.
+1. Modify the existing Create Kitty API to accept gender as a parameter.
 
 2. Create multiple kitties upon account creation to ensure there is at least one male and one female kitty. This option doesn't require modifications from the web server and can be handled within the wallet. The advantage is a larger pool of kitties for display on screens showing all kitties and owned kitties.
