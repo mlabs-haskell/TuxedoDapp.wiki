@@ -2,7 +2,7 @@ Documentation of **Cryptokitties on Polkadot using UTXO**
 
 [Testing guide](https://github.com/mlabs-haskell/TuxedoDapp/blob/master/Testing_Guide.md)
 
-[Build and run the DApp](https://github.com/mlabs-haskell/TuxedoDapp/wiki/Build-and-run-the-project)
+[Build and run the DApp](https://github.com/mlabs-haskell/TuxedoDapp/wiki/Build-and-run-the-DApp)
 
 [APIs spreadsheet](https://github.com/mlabs-haskell/TuxedoDapp/wiki/APIs-spreadsheet)
 
